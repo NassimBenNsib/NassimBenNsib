@@ -17,7 +17,7 @@ stack:
   backend: [Python, FastAPI, Node.js, NestJS, REST APIs, microservices]
   erp: [Odoo]
   data: [PostgreSQL, MongoDB, Redis]
-  cloud: [AWS, Azure]
+  cloud: [AWS, Google Cloud (GCP), Azure]
   devops: [Docker, CI/CD, Terraform, Ansible, Jenkins, Kubernetes, ArgoCD]
 
 languages:
