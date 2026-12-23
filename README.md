@@ -1,21 +1,45 @@
 # Hi, I'm Nassim 👋
 
-AI / Full-Stack Engineer & Team Lead, currently based in Tunisia (GMT+1) and **relocating to the UK**. Open to UK roles (on-site, hybrid or remote) and to remote work.
+```yaml
+# nassim.yaml
+name: Nassim Ben Nsib
+role: AI / Full-Stack Engineer & Team Lead
+location:
+  based_in: Tunisia (GMT+1)
+  open_to: [UK roles, remote]
+  uk_work: Skilled Worker sponsorship needed
 
-- 🤖 **AI:** LLM agents (MCP), AI support automation, RAG, OCR + AI document processing
-- ⚡ **Real-time:** live streaming translation and captioning (LiveKit)
-- 🧱 **Stack:** Next.js · React · TypeScript · Python / FastAPI · Node.js / NestJS · Odoo
-- ⚙️ **DevOps:** Docker, CI/CD, Terraform, Ansible, Jenkins, Kubernetes, ArgoCD
+focus:
+  ai: [LLM agents (MCP), AI support automation, RAG, OCR + AI documents]
+  realtime: [live streaming translation & captioning (LiveKit)]
+  automation: [n8n custom nodes, payment integrations]
 
-### Open-source n8n community nodes for payment gateways
+stack:
+  frontend: [Next.js, React, TypeScript]
+  backend: [Python, FastAPI, Node.js, NestJS]
+  erp: [Odoo]
+  data: [PostgreSQL, MongoDB, Redis]
+  devops: [Docker, CI/CD, Terraform, Ansible, Jenkins, Kubernetes, ArgoCD]
 
-| Node | Service |
-|---|---|
-| [n8n-nodes-flouci](https://github.com/NassimBenNsib/n8n-nodes-flouci) | Flouci (Tunisia) |
-| [n8n-nodes-konnect](https://github.com/NassimBenNsib/n8n-nodes-konnect) | Konnect (Tunisia) |
-| [n8n-nodes-cinetpay](https://github.com/NassimBenNsib/n8n-nodes-cinetpay) | CinetPay (West & Central Africa) |
-| [n8n-nodes-payplug](https://github.com/NassimBenNsib/n8n-nodes-payplug) | PayPlug (France) |
+languages:
+  arabic: native
+  english: fluent (written), intermediate (spoken)
+  french: B2
+  german: basic
+  italian: basic
 
-### Contact
+contact:
+  email: nassim.bennsib@hotmail.com
+  linkedin: linkedin.com/in/nassimbennsib
+```
 
-📫 nassim.bennsib@hotmail.com · [LinkedIn](https://www.linkedin.com/in/nassimbennsib)
+### 🔌 Open-source n8n community nodes
+
+| Node | Payment gateway | Region |
+|---|---|---|
+| [n8n-nodes-flouci](https://github.com/NassimBenNsib/n8n-nodes-flouci) | Flouci | Tunisia |
+| [n8n-nodes-konnect](https://github.com/NassimBenNsib/n8n-nodes-konnect) | Konnect | Tunisia |
+| [n8n-nodes-cinetpay](https://github.com/NassimBenNsib/n8n-nodes-cinetpay) | CinetPay | West & Central Africa |
+| [n8n-nodes-payplug](https://github.com/NassimBenNsib/n8n-nodes-payplug) | PayPlug | France |
+
+📫 [nassim.bennsib@hotmail.com](mailto:nassim.bennsib@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/nassimbennsib)
