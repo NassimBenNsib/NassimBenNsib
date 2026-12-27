@@ -37,6 +37,9 @@ contact:
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,nestjs,fastapi,tailwind,postgres,redis,docker,githubactions,linux,git,npm,ocaml&perline=9" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, NestJS, FastAPI, Tailwind CSS, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git, npm, OCaml" />
+  <br />
+  <img src="assets/odoo.svg" width="48" height="48" alt="Odoo" title="Odoo" />&nbsp;
+  <img src="assets/n8n.svg" width="48" height="48" alt="n8n" title="n8n" />
 </p>
 
 ![MCP](https://img.shields.io/badge/MCP-AI%20agents-black?style=for-the-badge)
