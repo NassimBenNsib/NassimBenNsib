@@ -33,6 +33,18 @@ contact:
   linkedin: linkedin.com/in/nassimbennsib
 ```
 
+### 🧰 Main tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,tailwind,postgres,redis,docker,githubactions,linux,git,npm,ocaml&perline=8" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind CSS, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git, npm, OCaml" />
+</p>
+
+![MCP](https://img.shields.io/badge/MCP-AI%20agents-black?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-8%20community%20nodes-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-16%E2%86%9220-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![LiveKit](https://img.shields.io/badge/LiveKit-real--time%20media-1F1F1F?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-LLM%20apps-4B32C3?style=for-the-badge)
+
 ### 🤖 AI agent tooling
 
 | Project | What it does | Type |
