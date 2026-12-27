@@ -15,11 +15,11 @@ focus:
 
 stack:
   frontend: [Next.js, React, TypeScript, Tailwind CSS]
-  backend: [Python, FastAPI, Node.js, REST APIs, microservices]
+  backend: [Python, FastAPI, Node.js, NestJS, REST APIs, microservices]
   erp: [Odoo]
   data: [PostgreSQL, Redis]
   devops: [Docker, GitHub Actions, CI/CD, CodeQL, Dependabot, Linux]
-  learning: [Kubernetes, Terraform, Ansible, Jenkins, ArgoCD, AWS, GCP, Azure, NestJS, MongoDB]
+  learning: [Kubernetes, Terraform, Ansible, Jenkins, ArgoCD, AWS, GCP, Azure, MongoDB]
 
 languages:
   arabic: native
@@ -36,7 +36,7 @@ contact:
 ### 🧰 Main tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,tailwind,postgres,redis,docker,githubactions,linux,git,npm,ocaml&perline=8" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, Tailwind CSS, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git, npm, OCaml" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,nestjs,fastapi,tailwind,postgres,redis,docker,githubactions,linux,git,npm,ocaml&perline=9" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, NestJS, FastAPI, Tailwind CSS, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git, npm, OCaml" />
 </p>
 
 ![MCP](https://img.shields.io/badge/MCP-AI%20agents-black?style=for-the-badge)
